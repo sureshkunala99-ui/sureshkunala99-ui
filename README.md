@@ -16,9 +16,9 @@ I’m a Computer Science student passionate about building practical AI and data
 
 * **Languages:** Python with GenAI, Python with AgenticAI
 * **AI/ML:** Machine Learning, Deep Learning, Computer Vision, NLP
-* **Frameworks & Libraries:** NumPy, Pandas
+* **Frameworks & Libraries:** NumPy, Pandas, Matlpotlib, Seaborn.
 * **Web & Apps:** Streamlit, FastAPI
-* **Databases & Tools:** GitHub
+* **Databases & Tools:** GitHub, SQL
 
 ---
 
